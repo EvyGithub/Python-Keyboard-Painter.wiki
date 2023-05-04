@@ -1,1 +1,2 @@
-we
+# Log-related things (idk what to call this part)
+The console window/shell window/whatever it is will be the "log," so take a look there if you did something wrong, like screw up using the text writing thing.
